@@ -12,5 +12,10 @@ def welcome():
     """Render the welcome page."""
     return render_template('welcome.html')
 
+@app.route('/about')
+def about():
+    """Render the about page."""
+    return render_template('about.html')
+
 if __name__ == '__main__':
     app.run(debug=True)
